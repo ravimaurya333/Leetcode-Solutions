@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -195,4 +196,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0175-combine-two-tables) |
+## Backtracking
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0090-subsets-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0090-subsets-ii](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
