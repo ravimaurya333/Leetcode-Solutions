@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0454-4sum-ii](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0704-binary-search) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0410-split-array-largest-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0494-target-sum) |
 | [0877-stone-game](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0877-stone-game) |
 ## Greedy
 |  |
@@ -200,8 +202,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0090-subsets-ii) |
+| [0494-target-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0494-target-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0090-subsets-ii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/ravimaurya333/Leetcode-Solutions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
